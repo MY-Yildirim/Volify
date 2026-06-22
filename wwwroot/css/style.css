@@ -1,0 +1,445 @@
+/* GENEL */
+
+body {
+    background: #121212;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* NAVBAR */
+
+.volify-navbar {
+    background: #0b0b0b;
+    border-bottom: 1px solid #222;
+}
+
+.navbar-brand {
+    color: #1db954 !important;
+    font-size: 24px;
+}
+
+.nav-link {
+    color: #ccc !important;
+}
+
+.nav-link:hover {
+    color: #1db954 !important;
+}
+
+.nav-search input {
+    background: #1e1e1e;
+    border: 1px solid #333;
+    color: white;
+}
+
+.nav-search input::placeholder {
+    color: #aaa;
+}
+
+/* HERO */
+
+.hero-section {
+    min-height: 360px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #1db954, #121212 65%);
+    color: white;
+}
+
+.hero-section h1 {
+    font-size: 70px;
+    font-weight: bold;
+}
+
+.hero-section p {
+    max-width: 600px;
+    font-size: 18px;
+    color: #e0e0e0;
+}
+
+.hero-search {
+    max-width: 650px;
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.hero-search input {
+    background: #1e1e1e;
+    border: 1px solid #333;
+    color: white;
+}
+
+.hero-search input::placeholder {
+    color: #aaa;
+}
+
+/* ŞARKI KARTLARI */
+
+.song-card {
+    background: #1e1e1e;
+    padding: 16px;
+    border-radius: 16px;
+    transition: 0.3s;
+    height: 100%;
+}
+
+.song-card:hover {
+    transform: translateY(-6px);
+    background: #252525;
+}
+
+.song-cover {
+    width: 100%;
+    height: 180px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #333, #111);
+    margin-bottom: 14px;
+}
+
+.song-card h6 {
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+.song-card p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+/* SANATÇILAR */
+
+.artist-avatar {
+    width: 130px;
+    height: 130px;
+    background: linear-gradient(135deg, #333, #111);
+    border-radius: 50%;
+    margin: auto;
+    transition: 0.3s;
+}
+
+.artist-avatar:hover {
+    transform: scale(1.06);
+    border: 3px solid #1db954;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #0b0b0b;
+    color: #aaa;
+    border-top: 1px solid #222;
+    padding: 22px;
+    margin-top: 70px;
+}
+
+/* ALT PLAYER */
+
+.music-player {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #0b0b0b;
+    border-top: 1px solid #222;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 28px;
+    z-index: 999;
+}
+
+.player-song {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 30%;
+}
+
+.player-cover {
+    width: 55px;
+    height: 55px;
+    background: linear-gradient(135deg, #333, #111);
+    border-radius: 8px;
+}
+
+.player-song small {
+    display: block;
+    color: #aaa;
+}
+
+.player-controls button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 22px;
+    margin: 0 10px;
+}
+
+.player-controls button:hover {
+    color: #1db954;
+}
+
+.player-volume {
+    width: 30%;
+    text-align: right;
+}
+
+.player-volume input {
+    width: 130px;
+}
+
+body {
+    padding-bottom: 90px;
+}
+
+
+/* DASHBOARD */
+
+.dashboard-card,
+.stat-card {
+    background: #1e1e1e;
+    border-radius: 18px;
+    padding: 24px;
+    border: 1px solid #2a2a2a;
+}
+
+.dashboard-card:hover,
+.stat-card:hover {
+    background: #252525;
+    transition: 0.3s;
+}
+
+.profile-photo {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #333, #111);
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid #1db954;
+}
+
+.profile-photo i {
+    font-size: 60px;
+    color: #aaa;
+}
+
+.stat-card {
+    text-align: center;
+}
+
+.stat-card h3 {
+    color: #1db954;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.stat-card p {
+    color: #aaa;
+    margin: 0;
+}
+
+.dashboard-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+.dashboard-list li {
+    padding: 12px;
+    background: #121212;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    color: #ddd;
+}
+
+/* AUTH SAYFALARI */
+
+.auth-body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1db954, #121212);
+}
+
+.auth-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.auth-card {
+    width: 380px;
+    padding: 32px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.06);
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.55);
+}
+
+.auth-card input {
+    background: #1e1e1e !important;
+    color: white !important;
+    border: 1px solid #333 !important;
+}
+
+.auth-card input::placeholder {
+    color: #aaa;
+}
+
+.auth-card .input-group button {
+    border: 1px solid #333;
+}
+
+.auth-card a {
+    color: #1db954;
+    text-decoration: none;
+}
+
+.profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+
+.about-hero {
+    background: linear-gradient(135deg, #1db954, #121212);
+    padding: 60px 25px;
+    border-radius: 20px;
+}
+
+.about-hero h1 {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.about-hero p {
+    max-width: 750px;
+    margin: 15px auto 0;
+    color: #ddd;
+}
+
+.info-card {
+    background: #1e1e1e;
+    border: 1px solid #2a2a2a;
+    border-radius: 18px;
+    padding: 28px;
+    height: 100%;
+}
+
+.info-card:hover {
+    background: #252525;
+    transition: 0.3s;
+}
+
+/* CONTACT */
+
+.contact-hero {
+    background: linear-gradient(135deg, #1db954, #121212);
+    padding: 60px 25px;
+    border-radius: 20px;
+}
+
+.contact-hero h1 {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.contact-hero p {
+    max-width: 700px;
+    margin: 15px auto 0;
+    color: #ddd;
+}
+
+.contact-card {
+    background: #1e1e1e;
+    border: 1px solid #2a2a2a;
+    border-radius: 18px;
+    padding: 30px;
+    height: 100%;
+}
+
+.contact-card:hover {
+    background: #252525;
+    transition: 0.3s;
+}
+
+.contact-card .form-control {
+    background: #121212;
+    color: white;
+    border: 1px solid #333;
+}
+
+.contact-card .form-control::placeholder {
+    color: #888;
+}
+
+.contact-card .form-control:focus {
+    background: #121212;
+    color: white;
+    border-color: #1db954;
+    box-shadow: none;
+}
+
+.song-form-card {
+    background: #1e1e1e;
+    border: 1px solid #2a2a2a;
+    border-radius: 18px;
+    padding: 30px;
+    max-width: 650px;
+    margin: auto;
+}
+
+.song-form-card input {
+    background: #121212;
+    color: white;
+    border: 1px solid #333;
+}
+
+.song-form-card input::placeholder {
+    color: #888;
+}
+
+iframe {
+    border-radius: 12px;
+    margin-top: 10px;
+}
+
+.song-cover-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 14px;
+}
+
+.artist-img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 12px;
+    border: 3px solid #2a2a2a;
+}
+
+.artist-card {
+    text-align: center;
+}
+
+.artists-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}

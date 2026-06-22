@@ -1,0 +1,35 @@
+@model Volify.Models.Song
+
+@{
+    ViewData["Title"] = "Şarkı Düzenle";
+}
+
+<div class="container mt-5">
+    <div class="song-form-card">
+
+        <h2 class="mb-4">✏️ Şarkı Düzenle</h2>
+
+        <form method="post">
+
+            <input type="hidden" asp-for="Id">
+
+            <input asp-for="Title" class="form-control mb-3" placeholder="Şarkı adı">
+
+            <input asp-for="Artist" class="form-control mb-3" placeholder="Sanatçı">
+
+            <input asp-for="ImageUrl" class="form-control mb-3" placeholder="Kapak görseli URL">
+
+            <input asp-for="SoundCloudUrl" class="form-control mb-3" placeholder="SoundCloud URL">
+
+            <button type="submit" class="btn btn-warning">
+                Güncelle
+            </button>
+
+            <a href="/Songs" class="btn btn-outline-light">
+                Geri Dön
+            </a>
+
+        </form>
+
+    </div>
+</div>
